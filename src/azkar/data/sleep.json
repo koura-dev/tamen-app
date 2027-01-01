@@ -1,0 +1,61 @@
+{
+  "id": "sleep",
+  "items": [
+    {
+      "id": "sleep-surah-112",
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ\nٱللَّهُ ٱلصَّمَدُ\nلَمْ يَلِدْ وَلَمْ يُولَدْ\nوَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "repeat": 3,
+      "source": "Tanzil Project; Sunnah.com",
+      "textSource": "Tanzil Project (CC BY 3.0)",
+      "reference": "Qur'an 112; Sahih al-Bukhari 5017",
+      "grade": "sahih"
+    },
+    {
+      "id": "sleep-surah-113",
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ\nمِن شَرِّ مَا خَلَقَ\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "repeat": 3,
+      "source": "Tanzil Project; Sunnah.com",
+      "textSource": "Tanzil Project (CC BY 3.0)",
+      "reference": "Qur'an 113; Sahih al-Bukhari 5017",
+      "grade": "sahih"
+    },
+    {
+      "id": "sleep-surah-114",
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ\nمَلِكِ ٱلنَّاسِ\nإِلَـٰهِ ٱلنَّاسِ\nمِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ\nٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ\nمِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "repeat": 3,
+      "source": "Tanzil Project; Sunnah.com",
+      "textSource": "Tanzil Project (CC BY 3.0)",
+      "reference": "Qur'an 114; Sahih al-Bukhari 5017",
+      "grade": "sahih"
+    },
+    {
+      "id": "sleep-ayat-al-kursi",
+      "arabic": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+      "repeat": 1,
+      "source": "Tanzil Project; Sunnah.com",
+      "textSource": "Tanzil Project (CC BY 3.0)",
+      "reference": "Qur’an 2:255; Sahih al-Bukhari 2311",
+      "grade": "sahih"
+    },
+    {
+      "id": "sleep-dua-tawfidh",
+      "arabic": "اللَّهُمَّ أسلَمتُ نَفسي إليكَ، وفوَّضتُ أمري إليكَ، ووجَّهتُ وَجْهي إليكَ، وأَلجَأْتُ ظَهري إليكَ، رَغبةً ورهبَةً إليكَ، لا ملجَأَ ولا منجَا منكَ إلا إليكَ، آمنتُ بكِتابِكَ الذي أنزلتَ، وبنَبيِّكَ الذي أرسَلتَ.",
+      "repeat": 1,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih al-Bukhari 6313",
+      "grade": "sahih"
+    },
+    {
+      "id": "sleep-upon-waking",
+      "arabic": "الحَمدُ للهِ الذي أحيانا بعد ما أماتَنا، وإليهِ النُّشُورُ.",
+      "repeat": 1,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih al-Bukhari 6312",
+      "grade": "sahih",
+      "timing": "upon-waking"
+    }
+  ],
+  "copyrightNotice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#===================================================================="
+}

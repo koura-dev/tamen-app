@@ -1,0 +1,50 @@
+{
+  "id": "after-prayer",
+  "items": [
+    {
+      "id": "after-prayer-astaghfirullah",
+      "arabic": "أستغفرُ اللهَ",
+      "repeat": 3,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih Muslim 591",
+      "grade": "sahih"
+    },
+    {
+      "id": "after-prayer-allahumma-anta-al-salam",
+      "arabic": "اللَّهُمَّ أنتَ السلامُ، ومنكَ السلامُ، تبارَكتَ يا ذا الجلالِ والإِكرامِ.",
+      "repeat": 1,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih Muslim 591",
+      "grade": "sahih"
+    },
+    {
+      "id": "after-prayer-tasbih-set",
+      "arabic": "سبحانَ اللهِ، والحَمدُ للهِ، واللهُ أكبَرُ",
+      "repeat": 33,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih Muslim 597a",
+      "grade": "sahih"
+    },
+    {
+      "id": "after-prayer-tahlil-completion",
+      "arabic": "لا إلهَ إلا اللهُ وحدَهُ لا شريكَ لهُ، لهُ المُلكُ ولهُ الحَمدُ وهو على كلِّ شيءٍ قديرٌ.",
+      "repeat": 1,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sahih Muslim 597a",
+      "grade": "sahih"
+    },
+    {
+      "id": "after-prayer-beneficial-knowledge",
+      "arabic": "اللَّهُمَّ إني أَسألكَ علماً نافعاً، ورزقاً طَيباً، وعملاً مُتقبَّلاً",
+      "repeat": 1,
+      "source": "Sunnah.com",
+      "textSource": "open-azkar (CC0 1.0)",
+      "reference": "Sunan Ibn Majah 925",
+      "grade": "sahih"
+    }
+  ]
+}

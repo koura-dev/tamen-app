@@ -1,0 +1,135 @@
+{
+  "name": "tamen",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import:azkar": "tsx scripts/import-azkar.ts",
+    "import:quran": "tsx scripts/import-quran.ts",
+    "validate:azkar": "tsx src/azkar/validate.ts",
+    "validate:quran": "tsx scripts/validate-quran.ts",
+    "build:web": "expo export -p web",
+    "electron:start": "electron .",
+    "electron:dev": "concurrently \"npx expo start --web\" \"npx wait-on http://localhost:8081 && electron .\"",
+    "electron:build": "npm run build:web && electron-builder",
+    "dist:win": "npm run build:web && electron-builder --win",
+    "dist:mac": "npm run build:web && electron-builder --mac",
+    "dist:linux": "npm run build:web && electron-builder --linux"
+  },
+  "dependencies": {
+    "@expo-google-fonts/amiri": "^0.4.0",
+    "@expo-google-fonts/amiri-quran": "^0.4.1",
+    "@expo-google-fonts/cairo": "^0.4.2",
+    "@expo-google-fonts/ibm-plex-sans-arabic": "^0.4.2",
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo/metro-runtime": "~58.0.19",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/bottom-tabs": "^7.4.0",
+    "@shopify/flash-list": "~2.3.2",
+    "@tanstack/query-async-storage-persister": "^5.108.4",
+    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-query-persist-client": "^5.108.4",
+    "adhan": "^4.4.6",
+    "expo": "~58.1.2",
+    "expo-application": "~58.1.2",
+    "expo-asset": "~58.0.21",
+    "expo-audio": "~58.0.12",
+    "expo-clipboard": "~58.0.4",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-haptics": "~58.0.8",
+    "expo-intent-launcher": "~58.0.3",
+    "expo-keep-awake": "~58.0.4",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-linking": "~58.0.17",
+    "expo-localization": "~58.0.5",
+    "expo-location": "~58.0.24",
+    "expo-network": "~58.0.6",
+    "expo-notifications": "~58.1.11",
+    "expo-router": "~58.0.35",
+    "expo-sensors": "~58.0.5",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.6",
+    "expo-updates": "~58.0.23",
+    "hijri-converter": "^1.1.1",
+    "i18next": "^25.5.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-i18next": "^16.2.4",
+    "react-native": "0.88.1",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "^0.21.4",
+    "react-native-worklets": "0.13.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "~19.3.0",
+    "concurrently": "^9.1.2",
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8",
+    "tsx": "^4.20.5",
+    "typescript": "~6.0.3",
+    "vitest": "^3.2.4",
+    "wait-on": "^8.0.2"
+  },
+  "build": {
+    "appId": "com.tamen.app",
+    "productName": "طمن — Tamen",
+    "copyright": "Copyright © 2025 Tamen",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "electron/**/*",
+      "dist/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "electron/main.js"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "assets/icon.png",
+      "sign": "scripts/no-sign.js",
+      "verifyUpdateCodeSignature": false,
+      "forceCodeSigning": false
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "assets/icon.png",
+      "category": "public.app-category.lifestyle"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "طمن — Tamen"
+    }
+  }
+}
